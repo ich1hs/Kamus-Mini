@@ -1,4 +1,4 @@
-![alt text](image.png)# Kamus Mini (Inggris -> Indonesia)
+![tugas](tugas.jog)# Kamus Mini (Inggris -> Indonesia)
 
 Aplikasi desktop GUI Java interaktif berbasis **Java Swing** untuk mencari terjemahan kosakata **Bahasa Inggris ke Bahasa Indonesia** menggunakan struktur data `java.util.HashMap`.
 
@@ -6,15 +6,13 @@ Aplikasi desktop GUI Java interaktif berbasis **Java Swing** untuk mencari terje
 
 ## Anggota Kelompok
 
-| No | Nama Lengkap | NIM | Peran |
-| :-: | :--- | :--- | :--- |
-| 1 | `[Nama Anggota 1]` | `[NIM Anggota 1]` | `[Peran, misal: Logika HashMap & Exception]` |
-| 2 | `[Nama Anggota 2]` | `[NIM Anggota 2]` | `[Peran, misal: Antarmuka GUI & Dokumentasi]` |
+| No | Nama Lengkap | NIM |
+| :-: | :--- | :--- |
+| 1 | `Ichwan Nur Heri Sulistyo` | `202510370110277` |
+| 2 | `Bima Daffa Anindya Yulianto` | `202510370110310` |
 
-- **Mata Kuliah:** Struktur Data (`[Kelas / Kelompok]`)
+- **Mata Kuliah:** Struktur Data (`G`)
 - **Institusi:** Universitas Muhammadiyah Malang (UMM) — 2026
-
-> **Catatan:** Silakan ganti placeholder di atas dengan data nama, NIM, kelas, dan peran kelompok Anda sebelum dikumpulkan.
 
 ---
 
