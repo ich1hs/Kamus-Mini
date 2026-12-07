@@ -1,6 +1,24 @@
-![tugas](tugas.jog)# Kamus Mini (Inggris -> Indonesia)
+<div align="center">
 
-Aplikasi desktop GUI Java interaktif berbasis **Java Swing** untuk mencari terjemahan kosakata **Bahasa Inggris ke Bahasa Indonesia** menggunakan struktur data `java.util.HashMap`.
+<img src="tugas.jpg" alt="Kamus Mini" width="220" />
+
+# Kamus Mini
+
+### *Inggris → Indonesia. Cepat, Interaktif, Berbasis HashMap.*
+
+**Aplikasi Desktop GUI Java Swing untuk Pencarian Terjemahan Kosakata Bahasa Inggris ke Bahasa Indonesia**
+
+[![Java](https://img.shields.io/badge/Java-JDK_8%2B-ED8B00?style=flat-square&logo=openjdk&logoColor=white)](https://openjdk.org/)
+[![Java Swing](https://img.shields.io/badge/GUI-Java_Swing-007396?style=flat-square)](https://docs.oracle.com/javase/tutorial/uiswing/)
+[![HashMap](https://img.shields.io/badge/Struktur_Data-java.util.HashMap-4CAF50?style=flat-square)](https://docs.oracle.com/en/java/javase/17/docs/api/java.base/java/util/HashMap.html)
+[![Kosakata](https://img.shields.io/badge/Kosakata-140_Entri-2196F3?style=flat-square)](#kategori-kosakata-awal-140-entri)
+[![UMM](https://img.shields.io/badge/UMM-Struktur_Data_(G)-8B0000?style=flat-square)](#anggota-kelompok)
+
+<br />
+
+[Anggota](#anggota-kelompok) • [Spesifikasi](#pemenuhan-spesifikasi-tugas) • [Fitur](#penjelasan-fitur) • [Screenshot](#screenshot-aplikasi) • [Kosakata](#kategori-kosakata-awal-140-entri) • [Cara Menjalankan](#cara-menjalankan-program)
+
+</div>
 
 ---
 
@@ -103,7 +121,7 @@ Menambahkan kosakata baru (`"cloud"` -> `"awan"`) secara dinamis ke `HashMap` se
 ## Struktur Folder
 
 ```text
-TUGAS/
+Kamus-Mini/
 ├── KamusMini.java
 ├── README.md
 └── screenshots/
@@ -123,7 +141,7 @@ TUGAS/
 ### Melalui Terminal / Command Prompt
 1. Masuk ke folder `TUGAS`:
    ```bash
-   cd TUGAS
+   cd Kamus-Mini
    ```
 2. Kompilasi file Java:
    ```bash
