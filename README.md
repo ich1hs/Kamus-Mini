@@ -83,19 +83,26 @@ Saat mencari kata yang tidak ada di `HashMap` (misalnya `"galaxy"`), `kamus.get(
 4. Penambahan Kosakata Baru (`+ Tambah Kata`)
 Menambahkan kosakata baru (`"cloud"` -> `"awan"`) secara dinamis ke `HashMap` sehingga badge jumlah kosakata di header bertambah menjadi `141 kosakata`.
 ![Tambah Kosakata Baru](screenshots/04-tambah-kosakata.png)
+
 ---
-Kategori Kosakata Awal (140 Entri)
-Kategori	Jumlah	Contoh Kosakata
-Benda & Tempat	40	`book` -> `buku`, `computer` -> `komputer`, `library` -> `perpustakaan`
-Makanan & Minuman	20	`water` -> `air`, `rice` -> `nasi`, `breakfast` -> `sarapan`
-Orang & Keluarga	15	`father` -> `ayah`, `teacher` -> `guru`, `family` -> `keluarga`
-Hewan	10	`cat` -> `kucing`, `bird` -> `burung`, `elephant` -> `gajah`
-Alam & Waktu	15	`sun` -> `matahari`, `rain` -> `hujan`, `today` -> `hari ini`
-Kata Sifat	20	`big` -> `besar`, `happy` -> `senang`, `difficult` -> `sulit`
-Kata Kerja & Sapaan	20	`eat` -> `makan`, `study` -> `belajar`, `hello` -> `halo`
-Total	140	—
+
+## Kategori Kosakata Awal (140 Entri)
+
+| Kategori | Jumlah | Contoh Kosakata |
+| :--- | :---: | :--- |
+| Benda & Tempat | 40 | `book` -> `buku`, `computer` -> `komputer`, `library` -> `perpustakaan` |
+| Makanan & Minuman | 20 | `water` -> `air`, `rice` -> `nasi`, `breakfast` -> `sarapan` |
+| Orang & Keluarga | 15 | `father` -> `ayah`, `teacher` -> `guru`, `family` -> `keluarga` |
+| Hewan | 10 | `cat` -> `kucing`, `bird` -> `burung`, `elephant` -> `gajah` |
+| Alam & Waktu | 15 | `sun` -> `matahari`, `rain` -> `hujan`, `today` -> `hari ini` |
+| Kata Sifat | 20 | `big` -> `besar`, `happy` -> `senang`, `difficult` -> `sulit` |
+| Kata Kerja & Sapaan | 20 | `eat` -> `makan`, `study` -> `belajar`, `hello` -> `halo` |
+| **Total** | **140** | — |
+
 ---
-Struktur Folder
+
+## Struktur Folder
+
 ```text
 Kamus-Mini/
 ├── KamusMini.java
@@ -106,8 +113,8 @@ Kamus-Mini/
     ├── 03-exception-peringatan.png
     └── 04-tambah-kosakata.png
 ```
+
 ---
-<<<<<<< HEAD
 
 ## Cara Menjalankan Program
 
@@ -117,25 +124,18 @@ Kamus-Mini/
 ### Melalui Terminal / Command Prompt
 1. Masuk ke folder `TUGAS`:
    ```bash
-=======
-Cara Menjalankan Program
-Prasyarat
-Java Development Kit (JDK) versi 8 atau lebih baru (diuji pada OpenJDK 27).
-Melalui Terminal / Command Prompt
-Masuk ke folder `TUGAS`:
-```bash
->>>>>>> 919ccb7f343b2eb7f3499680b893c2c4846a954a
    cd Kamus-Mini
    ```
-Kompilasi file Java:
-```bash
+2. Kompilasi file Java:
+   ```bash
    javac KamusMini.java
    ```
-Jalankan aplikasi:
-```bash
+3. Jalankan aplikasi:
+   ```bash
    java KamusMini
    ```
-Melalui IntelliJ IDEA
-Buka proyek di IntelliJ IDEA.
-Buka file `TUGAS/KamusMini.java`.
-Klik ikon Run (`▶`) di samping method `main`.
+
+### Melalui IntelliJ IDEA
+1. Buka proyek di IntelliJ IDEA.
+2. Buka file `TUGAS/KamusMini.java`.
+3. Klik ikon **Run** (`▶`) di samping method `main`.
