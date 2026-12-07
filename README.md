@@ -1,5 +1,4 @@
 <div align="center">
-<<<<<<< HEAD
 
 <img src="tugas.jpg" alt="Kamus Mini" width="220" />
 
@@ -21,20 +20,6 @@
 
 </div>
 
-=======
-<img src="tugas.jpg" alt="Kamus Mini" width="220" />
-Kamus Mini
-Inggris → Indonesia. Cepat, Interaktif, Berbasis HashMap.
-Aplikasi Desktop GUI Java Swing untuk Pencarian Terjemahan Kosakata Bahasa Inggris ke Bahasa Indonesia
-![Java](https://img.shields.io/badge/Java-JDK_8%2B-ED8B00?style=flat-square&logo=openjdk&logoColor=white)
-![Java Swing](https://img.shields.io/badge/GUI-Java_Swing-007396?style=flat-square)
-![HashMap](https://img.shields.io/badge/Struktur_Data-java.util.HashMap-4CAF50?style=flat-square)
-![Kosakata](https://img.shields.io/badge/Kosakata-140_Entri-2196F3?style=flat-square)
-![UMM](https://img.shields.io/badge/UMM-Struktur_Data_(G)-8B0000?style=flat-square)
-<br />
-Anggota • Spesifikasi • Fitur • Screenshot • Kosakata • Cara Menjalankan
-</div>
->>>>>>> 919ccb7f343b2eb7f3499680b893c2c4846a954a
 ---
 Anggota Kelompok
 No	Nama Lengkap	NIM
