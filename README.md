@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="tugas.jpg" alt="Kamus Mini" width="220" />
+<img src="tugas.jpg" alt="Kamus Mini" width="750" />
 
 # Kamus Mini
 
