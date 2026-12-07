@@ -1,4 +1,4 @@
-![tugas](tugas.jog)# Kamus Mini (Inggris -> Indonesia)
+![tugas](tugas.jpg)# Kamus Mini (Inggris -> Indonesia)
 
 Aplikasi desktop GUI Java interaktif berbasis **Java Swing** untuk mencari terjemahan kosakata **Bahasa Inggris ke Bahasa Indonesia** menggunakan struktur data `java.util.HashMap`.
 
