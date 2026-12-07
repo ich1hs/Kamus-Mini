@@ -21,20 +21,29 @@
 </div>
 
 ---
-Anggota Kelompok
-No	Nama Lengkap	NIM
-1	`Ichwan Nur Heri Sulistyo`	`202510370110277`
-2	`Bima Daffa Anindya Yulianto`	`202510370110310`
-Mata Kuliah: Struktur Data (`G`)
-Institusi: Universitas Muhammadiyah Malang (UMM) — 2026
+
+## Anggota Kelompok
+
+| No | Nama Lengkap | NIM |
+| :-: | :--- | :--- |
+| 1 | `Ichwan Nur Heri Sulistyo` | `202510370110277` |
+| 2 | `Bima Daffa Anindya Yulianto` | `202510370110310` |
+
+- **Mata Kuliah:** Struktur Data (`G`)
+- **Institusi:** Universitas Muhammadiyah Malang (UMM) — 2026
+
 ---
-Pemenuhan Spesifikasi Tugas
-Kriteria Tugas	Implementasi pada `KamusMini.java`
-Aplikasi GUI Java interaktif	Dibangun menggunakan `javax.swing.JFrame` dan komponen kustom (`RoundedPanel`, `RoundedButton`, `PlaceholderTextField`, `ModernScrollBarUI`)
-Penggunaan `java.util.HashMap`	Menyimpan seluruh pasangan kata `(kataInggris, artiIndonesia)` dalam `HashMap<String, String> kamus`
-Minimal 100 kosakata (Inggris -> Indonesia)	Memuat 140 kosakata awal yang dikelompokkan dalam 7 kategori (Benda & Tempat, Makanan & Minuman, Orang & Keluarga, Hewan, Alam & Waktu, Kata Sifat, dan Kata Kerja & Sapaan)
-Pencarian kata via input GUI	Input melalui `JTextField`, tombol Terjemahkan atau tombol `Enter`, serta klik langsung dari Daftar Kosakata
-Penanganan Exception (`get(k) == null`)	Melempar `KataTidakDitemukanException("Kata tidak ada di kamus")` ketika `kamus.get(kunci)` mengembalikan `null`, dan menampilkannya lewat `JOptionPane.WARNING_MESSAGE`
+
+## Pemenuhan Spesifikasi Tugas
+
+| Kriteria Tugas | Implementasi pada `KamusMini.java` |
+| :--- | :--- |
+| Aplikasi GUI Java interaktif | Dibangun menggunakan `javax.swing.JFrame` dan komponen kustom (`RoundedPanel`, `RoundedButton`, `PlaceholderTextField`, `ModernScrollBarUI`) |
+| Penggunaan `java.util.HashMap` | Menyimpan seluruh pasangan kata `(kataInggris, artiIndonesia)` dalam `HashMap<String, String> kamus` |
+| Minimal 100 kosakata (Inggris -> Indonesia) | Memuat **140 kosakata** awal yang dikelompokkan dalam 7 kategori (Benda & Tempat, Makanan & Minuman, Orang & Keluarga, Hewan, Alam & Waktu, Kata Sifat, dan Kata Kerja & Sapaan) |
+| Pencarian kata via input GUI | Input melalui `JTextField`, tombol **Terjemahkan** atau tombol `Enter`, serta klik langsung dari **Daftar Kosakata** |
+| Penanganan Exception (`get(k) == null`) | Melempar `KataTidakDitemukanException("Kata tidak ada di kamus")` ketika `kamus.get(kunci)` mengembalikan `null`, dan menampilkannya lewat `JOptionPane.WARNING_MESSAGE` |
+
 ---
 Penjelasan Fitur
 1. Pencarian & Terjemahan Kata (`HashMap.get`)
